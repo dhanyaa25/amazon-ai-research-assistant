@@ -177,4 +177,8 @@ The sidebar can discover existing Amazon text documents in the Module 7 project 
 - This application is a local portfolio prototype, not a publicly hosted service.
 
 **Portfolio focus:** retrieval engineering, evidence-grounded LLM applications, transparent retrieval comparison and critical interpretation of evaluation metrics.
+## Application Screenshot
 
+### AI-Powered Business Research Assistant
+
+![Amazon RAG Assistant](amazon_rag_demo.png)
